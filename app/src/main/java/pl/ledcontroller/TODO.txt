@@ -1,0 +1,17 @@
+adres bt
+dodaj tasme/edytuj
+dopiero jak dodana tasma to reszta
+zapisac dane aplikacji do pliku
+zapisywac dane aplikacji po zakonczeniu
+timeout wyszukiwania. koniec po polaczeniu
+okienka dialogowe gps bt
+mikrofon
+reorderable list dla tasm
+po uruchomieniu przycisk polacz
+przeniesc do viewmodel akcje ble
+// nie potrzebuje id ??? tak jak w esp id to numer listy
+dodac enum do komend
+
+najpierw dodanie tasmy led i sterowanie
+
+przycisk polacz z animacja laczenia jak udane to status polaczono jak nie przycisk polacz
